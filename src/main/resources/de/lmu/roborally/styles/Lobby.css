@@ -1,0 +1,120 @@
+.root {
+    -fx-background-image: url("/de/lmu/roborally/assets/templates/LobbyBackground.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.select-map {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-border-radius: 0;
+    -fx-effect: none;
+}
+
+
+.select-map.selected {
+    -fx-effect: dropshadow(gaussian, #ffcc33, 20, 0.5, 0, 0);
+}
+
+
+.select-map:pressed {
+    -fx-opacity: 0.8;
+}
+
+
+.image-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.image-button:pressed {
+    -fx-opacity: 0.8;
+}
+
+/* Select button special*/
+.image-button.select-button {
+    -fx-effect: dropshadow(gaussian, #ffcc33, 20, 0.6, 0, 0);
+}
+
+.image-button.select-button:disabled {
+    -fx-effect: none;
+}
+
+.select-button.used {
+    -fx-effect: none;
+}
+
+/* Ready button special*/
+/* default */
+.image-button.ready-button {
+
+}
+
+/* glow */
+.glow {
+    -fx-effect: dropshadow(gaussian, #ffcc33, 20, 0.6, 0, 0);
+}
+
+
+
+.user-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 16px;
+    -fx-text-fill: #ffcc66;
+}
+
+.user-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffcc66;
+    -fx-font-weight: bold;
+    -fx-font-size: 16px;
+    -fx-padding: 6 8;
+}
+
+.user-list .list-cell:selected {
+    -fx-background-color: rgba(255, 204, 102, 0.2);
+}
+
+
+.chat-anchor {
+    -fx-background-color: rgba(0, 0, 0, 0.4);
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+    -fx-background-radius: 8;
+    -fx-padding: 10;
+}
+
+
+.chat-list {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 4;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-text-fill: #ffcc66;
+}
+
+.chat-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffcc66;
+    -fx-font-weight: normal;
+    -fx-padding: 6 10;
+}
+
+.chat-list .list-cell:selected {
+    -fx-background-color: rgba(255, 204, 102, 0.2);
+}
+

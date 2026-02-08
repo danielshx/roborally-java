@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.ImageView?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.roborally.ai.AIController">
+    <padding>
+        <Insets bottom="10" left="10" right="10" top="10" />
+    </padding>
+    <children>
+      <HBox>
+         <children>
+              <Label style="-fx-font-size: 16px; -fx-font-weight: bold;" text="AI Controller: " />
+             <Label fx:id="aiNameLabel" style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #c9a44f;" text="" />
+             <ImageView fx:id="robotImage" fitHeight="32.0" fitWidth="32.0" preserveRatio="true" />
+         </children>
+      </HBox>
+
+        <HBox fx:id="modelSelectionHBox" alignment="CENTER_LEFT" spacing="10">
+            <children>
+                <Label text="Select Model:" />
+            </children>
+        </HBox>
+
+        <GridPane hgap="5" vgap="5">
+            <columnConstraints>
+                <ColumnConstraints hgrow="NEVER" />
+                <ColumnConstraints hgrow="NEVER" />
+                <ColumnConstraints hgrow="NEVER" />
+                <ColumnConstraints hgrow="NEVER" />
+            <ColumnConstraints />
+            <ColumnConstraints />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints />
+                <RowConstraints />
+            </rowConstraints>
+            <children>
+                <Label fx:id="stageLabel" text="Stage: " GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                <Label fx:id="stageValueLabel" text="0" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+                <Label fx:id="statusLabel" text="Status: " GridPane.columnIndex="2" GridPane.rowIndex="0" />
+                <Label fx:id="statusValueLabel" text="Idle" GridPane.columnIndex="3" GridPane.rowIndex="0" />
+                <Label text="Checkpoints: " GridPane.columnIndex="4" GridPane.rowIndex="0" />
+                <Label fx:id="checkpointsValue" text="0" GridPane.columnIndex="5" GridPane.rowIndex="0" />
+            </children>
+        </GridPane>
+    </children>
+</VBox>

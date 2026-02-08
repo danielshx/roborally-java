@@ -1,0 +1,56 @@
+.robot-selection-root {
+    -fx-background-image: url("/de/lmu/roborally/assets/templates/RobotSelectionBackground.png");
+    -fx-background-size: 800px 720px;
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+}
+
+.scaled-button {
+    -fx-background-color: transparent;
+    -fx-padding: 10;
+    -fx-content-display: top;
+}
+
+.select {
+    -fx-graphic: url("/de/lmu/roborally/assets/templates/Buttons/SelectButton.png");
+}
+
+.back {
+    -fx-graphic: url("/de/lmu/roborally/assets/templates/Buttons/BackButtonGrey.png");
+}
+
+.scaled-button:disabled {
+    -fx-opacity: 1.0;
+    -fx-text-fill: #999999;
+    -fx-background-color: transparent;
+    -fx-effect: none;
+    -fx-cursor: default;
+}
+
+.glow {
+    -fx-effect: dropshadow(gaussian, #ffcc33, 20, 0.6, 0, 0);
+}
+
+
+#robotGrid {
+    -fx-hgap: 10;
+    -fx-vgap: 10;
+}
+
+.image-view-scalable {
+    -fx-fit-width: 100%;
+    -fx-preserve-ratio: true;
+}
+
+.image-button {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+}
+
+.image-button:pressed {
+    -fx-opacity: 0.8;
+}

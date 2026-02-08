@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+
+<StackPane prefHeight="350.0" prefWidth="700.0" style="-fx-background-image: url('/de/lmu/roborally/assets/templates/Box%20Short%20Long.png'); -fx-background-size: cover; -fx-font-family: 'Orbitron', 'Arial', sans-serif;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.roborally.client.ui.game.PlayerBoardController">
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9a44f" height="90.0" stroke="#c9a44f" strokeType="INSIDE" width="90.0" StackPane.alignment="TOP_LEFT">
+      <StackPane.margin>
+         <Insets left="60.0" top="40.0" />
+      </StackPane.margin>
+   </Rectangle>
+    <VBox alignment="TOP_CENTER" spacing="5.0" style="-fx-padding: 40;">
+        <!-- Combined player info and cards section -->
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+            </padding>
+
+            <!-- Robot image -->
+            <ImageView fx:id="robotImage" fitHeight="80.0" fitWidth="80.0" preserveRatio="true" />
+
+            <!-- Player information with stack images -->
+            <VBox spacing="5.0">
+                <HBox alignment="CENTER_LEFT" spacing="5.0">
+                    <Label fx:id="playerNameLabel" style="-fx-font-size: 14px; -fx-font-weight: bold;" text="Player Name" />
+               <ProgressBar fx:id="timerProgressBar" prefHeight="18.0" prefWidth="232.0" progress="1.0" style="-fx-border-color: black; -fx-border-width: 1; -fx-accent: green;" visible="false" />
+                    <!-- Small robot representation -->
+                </HBox>
+
+                <HBox alignment="CENTER_LEFT" spacing="15.0">
+                    <Label fx:id="energyLabel" style="-fx-font-size: 12px;" text="Energy: 0" />
+                    <Label fx:id="checkpointLabel" style="-fx-font-size: 12px;" text="Checkpoints: 0" />
+                    <Label fx:id="yourTurnLabel" style="-fx-font-size: 12px;" />
+                </HBox>
+            </VBox>
+         <VBox.margin>
+            <Insets left="20.0" />
+         </VBox.margin>
+        </HBox>
+
+        <!-- 5 Card registers (compact) -->
+        <HBox fx:id="programmingContainer" alignment="CENTER" spacing="10.0">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+            </padding>
+            <ImageView fx:id="programming1" fitHeight="150.0" fitWidth="100.0" preserveRatio="true" />
+            <ImageView fx:id="programming2" fitHeight="150.0" fitWidth="100.0" preserveRatio="true" />
+            <ImageView fx:id="programming3" fitHeight="150.0" fitWidth="100.0" preserveRatio="true" />
+            <ImageView fx:id="programming4" fitHeight="150.0" fitWidth="100.0" preserveRatio="true" />
+            <ImageView fx:id="programming5" fitHeight="150.0" fitWidth="100.0" preserveRatio="true" />
+        </HBox>
+    </VBox>
+</StackPane>

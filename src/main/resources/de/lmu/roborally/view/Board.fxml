@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<StackPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1"
+           fx:controller="de.lmu.roborally.client.ui.game.BoardController"
+           fx:id="gridContainer"
+>
+    <padding>
+        <Insets top="10" right="10" bottom="10" left="10"/>
+    </padding>
+    <children>
+        <GridPane fx:id="boardGrid" hgap="0" vgap="0" gridLinesVisible="false" StackPane.alignment="CENTER"/>
+    </children>
+</StackPane>

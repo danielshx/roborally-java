@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressBar?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefWidth="800.0" style="-fx-background-image: url('/de/lmu/roborally/assets/templates/Box%20Short%20Long.png'); -fx-background-size: cover; -fx-font-family: 'Orbitron', 'Arial', sans-serif;" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.roborally.client.ui.game.CardSelectionController">
+   <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9a44f" height="90.0" stroke="#c9a44f" strokeType="INSIDE" width="90.0" StackPane.alignment="TOP_LEFT">
+      <StackPane.margin>
+         <Insets left="40.0" top="40.0" />
+      </StackPane.margin>
+   </Rectangle>
+    <VBox alignment="TOP_CENTER" prefWidth="800.0" spacing="10.0" style="-fx-padding: 20;">
+
+        <!-- Player Information Header -->
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <padding>
+                <Insets bottom="5.0" left="5.0" right="5.0" top="15.0" />
+            </padding>
+
+            <!-- Robot image -->
+            <ImageView fx:id="robotImage" fitHeight="80.0" fitWidth="80.0" preserveRatio="true" />
+
+            <!-- Player information with stack images -->
+            <VBox spacing="5.0">
+                <HBox alignment="CENTER_LEFT" spacing="5.0">
+                    <Label fx:id="playerNameLabel" style="-fx-font-size: 20px; -fx-font-weight: bold;" text="Player Name" textFill="GOLD">
+                  <font>
+                     <Font name="Bold Italic Art" size="12.0" />
+                  </font></Label>
+            
+                                                    <!-- Timer Progress Bar -->
+                <ProgressBar fx:id="timerProgressBar" prefHeight="18.0" prefWidth="250.0" progress="1.0" style="-fx-border-color: black; -fx-border-width: 1; -fx-accent: green;" visible="false" />
+                </HBox>
+
+                <HBox alignment="CENTER_LEFT" spacing="15.0">
+                    <Label fx:id="energyLabel" style="-fx-font-size: 16px;" text="Energy: 0" textFill="ORANGE" />
+                    <Label fx:id="checkpointLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" text="Checkpoints: 0" textFill="#ffd400" />
+                    <Label fx:id="yourTurnLabel" style="-fx-font-size: 16px; -fx-font-weight: bold;" textFill="LIMEGREEN" />
+                </HBox>
+            </VBox>
+
+            <!-- Drawing and discard stack -->
+            <HBox alignment="CENTER_RIGHT" spacing="5.0" HBox.hgrow="ALWAYS">
+                <ImageView fx:id="drawingStack" fitHeight="100.0" fitWidth="70.0" preserveRatio="true" />
+                <ImageView fx:id="discardStack" fitHeight="100.0" fitWidth="70.0" preserveRatio="true" />
+            </HBox>
+         <VBox.margin>
+            <Insets left="20.0" />
+         </VBox.margin>
+        </HBox>
+      <VBox fx:id="cardSelectionArea" prefHeight="264.0" prefWidth="740.0" VBox.vgrow="ALWAYS">
+         <VBox.margin>
+            <Insets left="20.0" />
+         </VBox.margin>
+         <children>
+            <ScrollPane fitToWidth="true" prefHeight="266.0" prefWidth="725.0" style="-fx-background: transparent; -fx-background-color: transparent;">
+               <content>
+                  <HBox prefHeight="84.0" prefWidth="738.0" spacing="12.0">
+                     <children>
+                        <VBox spacing="10.0">
+                           <children>
+                                 <Label prefHeight="30.0" prefWidth="168.0" style="-fx-font-size: 20px; -fx-text-fill: #cccccc; -fx-font-weight: bold;" text="Available Cards:">
+                                 <font>
+                                    <Font size="16.0" />
+                                 </font></Label>
+                                  <HBox fx:id="handContainer" prefWidth="758.0" spacing="8.0" style="-fx-background-color: rgba(0,0,0,0.2); -fx-border-color: #666; -fx-border-width: 1; -fx-border-radius: 5; -fx-padding: 10;">
+                                      <padding>
+                                          <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                      </padding>
+                                  </HBox>
+                           </children>
+                        </VBox>
+                  
+                                                  <!-- Selected Cards Section -->
+                          <VBox spacing="10.0">
+                              <Label prefHeight="30.0" prefWidth="233.0" style="-fx-font-size: 20px; -fx-text-fill: #cccccc; -fx-font-weight: bold;" text="Programming Registers:">
+                              <font>
+                                 <Font size="16.0" />
+                              </font></Label>
+                               <HBox fx:id="selectedCardsContainer" fillHeight="false" prefHeight="32.0" prefWidth="550.0" spacing="10.0" style="-fx-background-color: rgba(0,0,0,0.2); -fx-border-color: #666; -fx-border-width: 1; -fx-border-radius: 5; -fx-padding: 15;" VBox.vgrow="ALWAYS">
+                                   <padding>
+                                       <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                                   </padding>
+                               </HBox>
+                           <opaqueInsets>
+                              <Insets />
+                           </opaqueInsets>
+                          </VBox>
+                     </children>
+                  </HBox>
+               </content>
+            </ScrollPane>
+         </children>
+         <padding>
+            <Insets right="15.0" />
+         </padding>
+      </VBox>
+    </VBox>
+</StackPane>

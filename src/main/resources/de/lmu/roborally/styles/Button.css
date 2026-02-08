@@ -1,0 +1,60 @@
+.join-button {
+    -fx-background-image: url("../assets/templates/Buttons/JoinButton.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+}
+
+/* Hover-Effekt */
+.join-button:hover {
+    -fx-cursor: hand;
+    -fx-translate-y: 1;
+}
+
+/* Klick-Effekt */
+.join-button:pressed {
+    -fx-translate-y: 1;
+}
+
+.rules-button {
+    -fx-background-image: url("../assets/templates/Buttons/RulesButton.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+}
+
+.rules-button:hover {
+    -fx-opacity: 0.85;
+    -fx-cursor: hand;
+}
+
+.rules-button:pressed {
+    -fx-translate-y: 1;
+    -fx-opacity: 0.7;
+}
+
+.cancel-button {
+    -fx-background-image: url("../assets/templates/Buttons/CancelButton.png");
+    -fx-background-size: cover;
+    -fx-background-repeat: no-repeat;
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-radius: 0;
+    -fx-padding: 0;
+}
+
+.cancel-button:hover {
+    -fx-opacity: 0.85;
+    -fx-cursor: hand;
+}
+
+.cancel-button:pressed {
+    -fx-translate-y: 1;
+    -fx-opacity: 0.7;
+}

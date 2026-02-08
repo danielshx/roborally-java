@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1"
+            fx:controller="de.lmu.roborally.client.ui.layout.AILayoutController"
+            fx:id="layoutRoot"
+            style="-fx-font-family: 'Orbitron', 'Arial', sans-serif;"
+>
+    <center>
+        <AnchorPane fx:id="boardContainer" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"/>
+    </center>
+    <right>
+        <AnchorPane fx:id="chatContainer" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"/>
+    </right>
+    <bottom>
+        <AnchorPane fx:id="aiContainer" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0"
+                    AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0"/>
+    </bottom>
+</BorderPane>

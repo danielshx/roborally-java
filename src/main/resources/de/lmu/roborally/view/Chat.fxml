@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane styleClass="chat-root" stylesheets="@../styles/Chat.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.roborally.client.ui.ChatController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="10" style="-fx-padding: 10;">
+            <Label fx:id="sendToLabel" text="Send to:" />
+            <ComboBox fx:id="targetUserComboBox" prefWidth="150">
+                <styleClass>
+                    <String fx:value="combo-box-popup" />
+                    <String fx:value="combo-box" />
+                </styleClass>
+            </ComboBox>
+        </HBox>
+    </top>
+    <center>
+        <ListView fx:id="chatListView" prefHeight="300.0" prefWidth="234.0" styleClass="chat-list" BorderPane.alignment="TOP_CENTER">
+            <BorderPane.margin>
+                <Insets right="3.0" />
+            </BorderPane.margin>
+        </ListView>
+    </center>
+    <bottom>
+        <VBox>
+            <BorderPane.margin>
+                <Insets />
+            </BorderPane.margin>
+            <children>
+                <HBox fx:id="inputContainer" alignment="CENTER_LEFT" spacing="10" style="-fx-padding: 10;">
+                    <TextField fx:id="messageTextField" promptText="Type your message..." styleClass="text-field" HBox.hgrow="ALWAYS" />
+                    <Button fx:id="sendButton" text="Send" />
+               <VBox.margin>
+                  <Insets top="30.0" />
+               </VBox.margin>
+                </HBox>
+            </children>
+        </VBox>
+    </bottom>
+</BorderPane>

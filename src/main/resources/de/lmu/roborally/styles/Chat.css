@@ -1,0 +1,147 @@
+.chat-root {
+    -fx-background-color: transparent;
+}
+
+.chat-root .label {
+    -fx-text-fill: #ffcc66;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.chat-root .combo-box {
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-border-color: #ffcc66;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #ffcc66;
+}
+
+.chat-root .combo-box .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffcc66;
+}
+
+.chat-root .list-view {
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-border-color: transparent;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #ffcc66;
+}
+
+.chat-root .list-view .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #ffcc66;
+    -fx-padding: 4 8;
+}
+
+.chat-root .text-field {
+    -fx-background-color: rgba(0, 0, 0, 0.3);
+    -fx-text-fill: #ffcc66;
+    -fx-border-color: #ffcc66;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 13px;
+}
+
+.chat-list .list-cell {
+    -fx-text-fill: white;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: transparent;
+    -fx-padding: 4 10;
+}
+
+.chat-root .button {
+    -fx-background-color: #ffcc66;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s ease;
+}
+
+.chat-root .button:hover {
+    -fx-background-color: #ffaa00;
+    -fx-effect: dropshadow(gaussian, rgba(255, 204, 102, 0.5), 10, 0, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.chat-root .button:pressed {
+    -fx-background-color: #ff8800;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* Send Button Animation */
+.send-button-animation {
+    -fx-background-color: #ffcc66;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: hand;
+    -fx-transition: all 0.3s ease;
+}
+
+.send-button-animation:hover {
+    -fx-background-color: #ffaa00;
+    -fx-effect: dropshadow(gaussian, rgba(255, 204, 102, 0.5), 10, 0, 0, 0);
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.send-button-animation:pressed {
+    -fx-background-color: #ff8800;
+    -fx-scale-x: 0.95;
+    -fx-scale-y: 0.95;
+}
+
+/* Sending Animation */
+.sending-animation {
+    -fx-background-color: #ffcc66;
+    -fx-text-fill: black;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-cursor: wait;
+    -fx-opacity: 0.7;
+    -fx-effect: dropshadow(gaussian, rgba(255, 204, 102, 0.8), 15, 0, 0, 0);
+}
+
+.combo-box-popup .list-view {
+    -fx-background-color: rgba(0, 0, 0, 0.8);
+    -fx-border-color: #ffcc66;
+    -fx-border-width: 1;
+}
+
+.combo-box-popup .list-cell {
+    -fx-text-fill: #ffcc66;
+    -fx-font-family: "Orbitron", "Arial", sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: transparent;
+}
+
+.combo-box-popup .list-cell:hover {
+    -fx-background-color: rgba(255, 204, 102, 0.1);
+}
+
+/* Scrollbar-Style */
+.chat-list .scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.chat-list .scroll-bar .thumb {
+    -fx-background-color: #ffcc66;
+    -fx-background-radius: 5;
+}
+
+.chat-list .scroll-bar .track {
+    -fx-background-color: rgba(255, 255, 255, 0.1);
+    -fx-background-radius: 5;
+}
+
+

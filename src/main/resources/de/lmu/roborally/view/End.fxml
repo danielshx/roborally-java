@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+
+<StackPane fx:id="confettiPane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="de.lmu.roborally.client.ui.game.EndController">
+   <children>
+      <BorderPane prefHeight="400.0" prefWidth="600.0" style="-fx-background-image: url('/de/lmu/roborally/assets/templates/Screen.png'); -fx-background-size: cover; -fx-font-family: 'Orbitron', 'Arial', sans-serif;">
+          <center>
+              <VBox alignment="CENTER" spacing="20.0" style="-fx-background-image: url('/de/lmu/roborally/assets/templates/Box%20Short.png'); -fx-background-size: 100% 100%; -fx-background-repeat: no-repeat;">
+                  <children>
+                      <Label fx:id="winnerTitle" style="-fx-text-fill: white; -fx-font-weight: bold; -fx-font-family: 'Orbitron', 'Arial', sans-serif;" text="Game Ended">
+                          <font>
+                              <Font size="36.0" />
+                          </font>
+                      </Label>
+                      <Label fx:id="winnerLabel" style="-fx-text-fill: gold; -fx-font-size: 20px; -fx-font-weight: bold;" />
+                      <ImageView fx:id="mainMenuButton" fitHeight="74.0" fitWidth="149.0" onMouseClicked="#onMainMenu">
+                          <Image url="@../assets/templates/BackToLobbyButton.png" />
+                      </ImageView>
+      
+                  </children>
+                  <padding>
+                      <Insets bottom="33.0" left="33.0" right="33.0" top="33.0" />
+                  </padding>
+                  <BorderPane.margin>
+                      <Insets bottom="150.0" left="150.0" right="150.0" top="150.0" />
+                  </BorderPane.margin>
+              </VBox>
+          </center>
+      </BorderPane>
+   </children>
+</StackPane>
